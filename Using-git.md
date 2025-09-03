@@ -48,3 +48,13 @@ $ git push
 
 If `git add` adds contents to a box, and `git commit` closes and labels its contents, think about `git push` as shipping the box to its final destination.
 
+
+## git log
+
+Inside every git repository folder is a *hidden* subdirectory called `.git`, which is where the version control files, including the log messages, are actually stored.
+
+Running `git log` prints the descriptions that go with each previous `git commit` 
+
+```bash
+$ git log
+```

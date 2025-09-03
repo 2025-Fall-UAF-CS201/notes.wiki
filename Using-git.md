@@ -77,3 +77,45 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 ```
+
+The message tells us what to do: run `git add` on `foo.swift`
+
+```bash
+$ git add foo.swift
+```
+
+After running `git add`, we can now run `git status` again.
+
+```bash
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   foo.swift
+```
+
+This time, `git status` tells us that the change is ready to be committed.
+
+```bash
+$ git commit -m "Created new file foo.swift"
+```
+
+After the commit, we can run `git status`
+
+```bash
+$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+```
+
+We see from this message that there is "nothing to commit", and that it's time to run `git push` to send the changes to the remote repository.
+
+```bash
+$ git push
+```
+

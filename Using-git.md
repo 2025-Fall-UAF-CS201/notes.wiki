@@ -58,3 +58,22 @@ Running `git log` prints the descriptions that go with each previous `git commit
 ```bash
 $ git log
 ```
+
+## git status
+
+Use `git status` to determine if you need to run `git add`, `git commit`, or `git push`
+
+Let's say you just created a new file, called `foo.swift`. Here's what you should see if you run `git status`
+
+```bash
+$ git status
+
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	foo.swift
+
+nothing added to commit but untracked files present (use "git add" to track)
+```

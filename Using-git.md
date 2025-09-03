@@ -119,3 +119,17 @@ We see from this message that there is "nothing to commit", and that it's time t
 $ git push
 ```
 
+Eventually, you will edit your file(s). After making changes to a file, `git status` will show you that you once again need to run `git add` on `foo.swift`
+
+```bash
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   foo.swift
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```

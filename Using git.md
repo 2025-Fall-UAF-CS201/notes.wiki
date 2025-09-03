@@ -2,8 +2,8 @@
 
 A **git repository** is a directory. 
 
-```
-$ pwd
+```bash
+pwd
 ```
 
 Inside this folder is a *hidden* subdirectory called `.git`, which is where the version control files are actually stored.

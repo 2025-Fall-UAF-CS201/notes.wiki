@@ -15,7 +15,7 @@ After editing a file, `git add` tells `git` that the provided file(s) have chang
 $ git add tour.swift
 ```
 
-### Metaphor: packing a box
+#### Metaphor: packing a box
 
 Every time you run `git add`, think about adding an item into a box. Each change to a file is on a piece of paper. Those changes get put into the box using `git add`.
 
@@ -31,7 +31,7 @@ This is a longer description.
 It might be 2 or 3 sentences long."
 ```
 
-### Metaphor: closing and labeling the box
+#### Metaphor: closing and labeling the box
 
 If `git add` adds contents to a box, think about `git commit` as taping the box shut and labeling its contents.
 
@@ -44,7 +44,7 @@ After running `git commit`, the next step is to send your labeled changes to the
 $ git push
 ```
 
-### Metaphor: shipping the box
+#### Metaphor: shipping the box
 
 If `git add` adds contents to a box, and `git commit` closes and labels its contents, think about `git push` as shipping the box to its final destination.
 

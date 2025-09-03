@@ -1,1 +1,5 @@
-Welcome to the notes wiki!
+# CS 201 notes
+
+- [[Using git]]
+- [[Command line]]
+- 

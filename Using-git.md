@@ -6,11 +6,45 @@ A **git repository** is a directory.
 $ pwd
 ```
 
+## git add
+
 Inside this folder is a *hidden* subdirectory called `.git`, which is where the version control files are actually stored.
 
-
-After editing a file, `git add` tells 
+After editing a file, `git add` tells `git` that the provided file(s) have changed, and should be included in the next commit.
 ```bash
 $ git add tour.swift
 ```
+
+### Metaphor: packing a box
+
+Every time you run `git add`, think about adding an item into a box. Each change to a file is on a piece of paper. Those changes get put into the box using `git add`.
+
+
+## git commit
+
+After adding one or more files using `git add`, the next step is to run `git commit`. When you run `git commit` you will provide a human-readable description of what changed since the last commit.
+
+```bash
+$ git commit -m "This is a single-line summary of my recent changes.
+
+This is a longer description. 
+It might be 2 or 3 sentences long."
+```
+
+### Metaphor: closing and labeling the box
+
+If `git add` adds contents to a box, think about `git commit` as taping the box shut and labeling its contents.
+
+
+## git push
+
+After running `git commit`, the next step is to send your labeled changes to the remote git repository on `github.com`. Doing so lets the instructor see, grade, and provide feedback on your work.
+
+```bash
+$ git push
+```
+
+### Metaphor: shipping the box
+
+If `git add` adds contents to a box, and `git commit` closes and labels its contents, think about `git push` as shipping the box to its final destination.
 

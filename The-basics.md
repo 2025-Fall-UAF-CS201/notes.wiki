@@ -12,7 +12,11 @@ let sequence = ["CS 201 students", "y'all", "and Dr. Chappell"]
 
 for greeting in greetings {
    for person in sequence {
-      print(greeting, person)
+      if greeting == "Hi" {
+          print("I don't want to say \(greeting)")
+      } else {
+        print(greeting, person)
+      }
    }
 }
 ```

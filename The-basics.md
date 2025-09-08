@@ -7,10 +7,13 @@ print("Hi there")
 * for loop
 
 ```swift
-let sequence = ["Hello", "there", "CS", "201"]
+let greetings = ["Hello there", "Hi", "Great job getting out of bed"]
+let sequence = ["CS 201 students", "y'all", "and Dr. Chappell"]
 
-for item in sequence {
-print(item)
+for greeting in greetings {
+   for person in sequence {
+      print(greeting, person)
+   }
 }
 ```
 

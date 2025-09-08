@@ -1,4 +1,9 @@
 * print
+
+```swift
+print("Hi there")
+```
+
 * for loop
 * CommandLine.arguments
 * conditional (if statement)

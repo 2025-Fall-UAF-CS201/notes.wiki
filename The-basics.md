@@ -10,7 +10,7 @@ print("Hi there")
 let sequence = ["Hello", "there", "CS", "201"]
 
 for item in sequence {
-   print(item)
+print(item)
 }
 ```
 
